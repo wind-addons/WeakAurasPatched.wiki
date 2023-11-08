@@ -11,7 +11,7 @@
 
 # 🔄 Will This Project Continue to Update?
 Yes, I have created a bot to automatically update the WeakAurasPatched version.  
-Typically, the new version will be packaged within 10 minutes of the official version's release.
+Typically, the new version will be packaged within 20 minutes of the official version's release.
 
 # 📝 Preparation
 
