@@ -1,26 +1,26 @@
-# The things you need to know before you using WeakAurasPatched
+# 📦 Things You Need to Know Before Using WeakAurasPatched
 
-1. WeakAurasPatched is an UNOFFICIAL WeakAuras version, you have to use it at your own risk.
-2. WeakAurasPatched allows external code changes to be loaded, which is blocked in WeakAuras.
-   - ElvUI_WindTools WeakAuras skin will only supports WeakAurasPatched. (since 3.42)
+1. WeakAurasPatched is an UNOFFICIAL version of WeakAuras; use it at your own risk.
+2. WeakAurasPatched allows for the loading of external code changes, which are blocked in the official WeakAuras.
+   - The ElvUI_WindTools WeakAuras skin will only support WeakAurasPatched (as of version 3.42).
 3. There should be no difference in functionality between the two versions.
-4. The config of WeakAuras can be used in WeakAurasPatched, verse visa. There is no switching cost.
+4. The configuration from WeakAuras can be used in WeakAurasPatched, and vice versa, with no cost to switch.
+5. You can always find help in [Discord Server](https://discord.gg/xhUHVCgAGy)!
 
-# Is this project will continue to update?
+# 🔄 Will This Project Continue to Update?
 Yes, I have created a bot to automatically update the WeakAurasPatched version.  
-Generally, the new version will be packed within 10 minutes after the official version is released.
+Typically, the new version will be packaged within 10 minutes of the official version's release.
 
-# Preparation
+# 📝 Preparation
 
-1. Backup your WeakAuras config in WTF folder. (Recommended)
-2. Delete WeakAuras in your AddOns folder, but DO NOT DELETE YOUR WEAKAURAS DATA INSIDE WTF FOLDER.
+1. Back up your WeakAuras configuration in the WTF folder. (Recommended)
+2. Delete WeakAuras from your AddOns folder, but DO NOT DELETE YOUR WEAKAURAS DATA WITHIN THE WTF FOLDER.
 
+# 📥 Download
 
-# Download
+1. Visit the [releases page](https://github.com/fang2hou/WeakAurasPatched/releases) and download the latest version to your computer.
+![weakaurapatched download](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/54d15d76-ac68-44c9-b723-c4929de0c14b)
 
-1. Go to the [release](https://github.com/fang2hou/WeakAurasPatched/releases) page, and then download the latest version to your computer.
-![Snipaste_2023-11-08_20-23-24](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/f6e1f4b6-e8b1-41be-a875-4fc92cc32ab3)
+2. Unzip the file and move the five folders from within the zip file to your AddOns folder.
 
-2. Unzip the file, and move five folders inside the zip file to your AddOns folder.
-
-3. Restart or reload WoW, you can see the `Patched WeakAuras` in your addon list.
+3. Restart or reload WoW. You should see `Patched WeakAuras` in your AddOn list.
