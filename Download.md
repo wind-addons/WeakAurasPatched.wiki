@@ -1,3 +1,5 @@
+📢 **Curseforge version is under reviewing, currently only can be download in GitHub.**
+
 # 📦 Things You Need to Know Before Using WeakAurasPatched
 
 1. WeakAurasPatched is an UNOFFICIAL version of WeakAuras; use it at your own risk.
