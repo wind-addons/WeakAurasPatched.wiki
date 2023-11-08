@@ -30,6 +30,9 @@ Typically, the new version will be packaged within 20 minutes of the official ve
 
 ![2](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/bfb62ae5-b61d-4638-afe4-31625bee54f3)
 
+4. Click 'Install' button to install.
+
+![image](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/cd7e097a-17cf-4dfb-9229-a21f3d4eb26b)
 
 # 📥 Manually Install
 
