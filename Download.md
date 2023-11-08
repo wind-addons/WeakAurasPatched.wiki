@@ -1,5 +1,3 @@
-📢 **Curseforge version is under reviewing, currently only can be download in GitHub.**
-
 # 📦 Things You Need to Know Before Using WeakAurasPatched
 
 1. WeakAurasPatched is an UNOFFICIAL version of WeakAuras; use it at your own risk.
@@ -16,16 +14,33 @@ Typically, the new version will be packaged within 20 minutes of the official ve
 # 📝 Preparation
 
 1. Back up your WeakAuras configuration in the WTF folder. (Recommended)
+
 2. Delete WeakAuras from your AddOns folder, but DO NOT DELETE YOUR WEAKAURAS DATA WITHIN THE WTF FOLDER.
+
 ![delete wa](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/d66ca0cf-16c7-4f32-a212-ff2782c03d94)
 
-# 📥 Download
+# 😍 Install & Auto-update via WowUp
+1. Downlaod and install `WowUp with Wago` or `WowUP with Curseforge` from [wowup.io](https://wowup.io).
+
+2. Click 'Get Addons' -> 'Install from URL'.
+
+![image](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/7188411e-01ca-4d89-9e16-3a6aa33dc430)
+
+3. Input `https://github.com/fang2hou/WeakAurasPatched` and click 'Import' Button.
+
+![2](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/bfb62ae5-b61d-4638-afe4-31625bee54f3)
+
+
+# 📥 Manually Install
 
 1. Visit the [releases page](https://github.com/fang2hou/WeakAurasPatched/releases) and download the latest version to your computer.
+
 ![weakaurapatched download](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/54d15d76-ac68-44c9-b723-c4929de0c14b)
 
 2. Unzip the file and move the five folders from within the zip file to your AddOns folder.
+
 ![unzip wap](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/237da08b-018e-4152-a916-12d932d0f0a6)
 
 3. Restart or reload WoW. You should see `Patched WeakAuras` in your AddOn list.
+
 ![addonlist](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/f9483667-3040-4405-b7b9-2bb62ef34c16)
