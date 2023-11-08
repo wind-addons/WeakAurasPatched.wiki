@@ -23,6 +23,7 @@ Typically, the new version will be packaged within 10 minutes of the official ve
 ![weakaurapatched download](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/54d15d76-ac68-44c9-b723-c4929de0c14b)
 
 2. Unzip the file and move the five folders from within the zip file to your AddOns folder.
-![delete wa](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/e26bc755-fa37-4ada-8c30-cec335bae068)
+![unzip wap](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/237da08b-018e-4152-a916-12d932d0f0a6)
+
 3. Restart or reload WoW. You should see `Patched WeakAuras` in your AddOn list.
 ![addonlist](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/f9483667-3040-4405-b7b9-2bb62ef34c16)
