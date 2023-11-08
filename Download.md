@@ -1,3 +1,5 @@
+📢 If you are not interested in styling WeakAuras all icons, bars, options without Masque, official version is recommanded.
+
 # 📦 Things You Need to Know Before Using WeakAurasPatched
 
 1. WeakAurasPatched is an UNOFFICIAL version of WeakAuras; use it at your own risk.
