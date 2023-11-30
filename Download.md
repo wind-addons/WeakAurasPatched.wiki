@@ -1,6 +1,6 @@
 📢 If you are not interested in styling WeakAuras all icons, bars, options without Masque, official version is recommanded.
 
-![WeakAurasPatchedCompare](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/8af6d266-9952-426a-95c0-30703fcdb018)
+![WeakAurasPatchedCompare](https://github.com/fang2hou/WeakAurasPatched/assets/6694722/3fc8ad87-9211-4322-9814-fc5cdc59c5e8)
 
 # 📦 Things You Need to Know Before Using WeakAurasPatched
 
